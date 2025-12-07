@@ -88,7 +88,7 @@ function Footer() {
   return (
     <FooterContainer>
       <FooterWrapper>
-        <Logo>Angana Kundu</Logo>
+        <Logo>Ankita Hui</Logo>
         <Nav>
           <NavLink href="#about">About</NavLink>
           <NavLink href="#skills">Skills</NavLink>
@@ -103,7 +103,7 @@ function Footer() {
           <SocialMediaIcon href={Bio.insta} target="display"><InstagramIcon /></SocialMediaIcon>
         </SocialMediaIcons>
         <Copyright>
-          &copy; 2025  Angana Kundu. All rights reserved.
+          &copy; 2025  Ankita Hui. All rights reserved.
         </Copyright>
 
       </FooterWrapper>

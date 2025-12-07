@@ -22,10 +22,10 @@ const Projects = ({openModal,setOpenModal}) => {
             <ToggleButton value="all" onClick={() => setToggle('all')}>All</ToggleButton>
           }
           <Divider />
-          {toggle === 'flutter app' ?
-            <ToggleButton active value="flutter app" onClick={() => setToggle('flutter app')}>Flutter APP'S</ToggleButton>
+          {toggle === 'poster' ?
+            <ToggleButton active value="flutter app" onClick={() => setToggle('flutter app')}>Poster</ToggleButton>
             :
-            <ToggleButton value="flutter app" onClick={() => setToggle('flutter app')}>Flutter APP'S</ToggleButton>
+            <ToggleButton value="flutter app" onClick={() => setToggle('flutter app')}>Poster</ToggleButton>
           }
           <Divider />
           {toggle === 'android app' ?
